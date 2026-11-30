@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/11/29 10:54 JST",
+  "updated_at": "2026/11/30 11:29 JST",
   "articles": [
     {
       "title_ja": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -128,88 +128,88 @@
       "url": "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/"
     },
     {
-      "title_ja": "grepの代わりに1クエリでコードを返す「codegraph」をalias解決と重複コードで検証した",
-      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "AIで仕事はどう変わる？なくなる仕事・残る仕事と今やるべき備え",
+      "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "技術・実践に関する重要アップデートと最新機能の公開",
-        "colbymchenry/codegraph(MIT License)は、コーディングエージェント(Claude Code・Cursor・Codex CLIなど...",
+        "国内トレンドに関する重要アップデートと最新機能の公開",
+        "<p>&#12300;AI&#12391;&#20181;&#20107;&#12364;&#12394;&#12367;&#12394;&#12427;&#1...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "技術・実践",
-      "category_desc": "エンジニア技術・実践ノウハウ",
-      "source": "Zenn (AI)",
-      "url": "https://zenn.dev/matsushima_a/articles/day-060-codegraph-call-graph-for-agents"
+      "tag": "国内トレンド",
+      "category_desc": "国内ニュース・トレンド",
+      "source": "AINOW",
+      "url": "https://ainow.ai/2026/11/29/278583/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2581%25a7%25e4%25bb%2595%25e4%25ba%258b%25e3%2581%25af%25e3%2581%25a9%25e3%2581%2586%25e5%25a4%2589%25e3%2582%258f%25e3%2582%258b%25ef%25bc%259f%25e3%2581%25aa%25e3%2581%258f%25e3%2581%25aa%25e3%2582%258b%25e4%25bb%2595%25e4%25ba%258b%25e3%2583%25bb%25e6%25ae%258b%25e3%2582%258b%25e4%25bb%2595%25e4%25ba%258b%25e3%2581%25a8"
     },
     {
-      "title_ja": "Cloudflare Radar実測データで見る日本のAIボット比率と個人VPS・ブログの無料防御メモ",
-      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "技術・実践に関する重要アップデートと最新機能の公開",
-        "本記事は SiliconBench で検証した Cloudflare Radar API v4（対象期間: 2026-10-31T14:00:00Z 〜 202...",
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExc...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "技術・実践",
-      "category_desc": "エンジニア技術・実践ノウハウ",
-      "source": "Zenn (AI)",
-      "url": "https://zenn.dev/auto_tool_lab/articles/cloudflare-radar-jp-ai-bot-defense-2026"
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html"
     },
     {
-      "title_ja": "他人の SKILL.md や MCP 設定を入れる前に見る4つの形と、正規表現では見えないもの",
-      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "技術・実践に関する重要アップデートと最新機能の公開",
-        "便利そうな SKILL.md を見つけて、フォルダに置く。MCP の設定例を README から写して、自分の設定に足す。すぐに終わる作業ですが、置いたものは「...",
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "技術・実践",
-      "category_desc": "エンジニア技術・実践ノウハウ",
-      "source": "Zenn (AI)",
-      "url": "https://zenn.dev/zeuslab/articles/8fa152e19e3edc"
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html"
     },
     {
-      "title_ja": "AIの性能が上がるほど歓喜し、そして絶望する",
+      "title_ja": "AIエージェントが試せずに書いた手順書の誤りを、チェックリストにためていく",
       "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
         "技術・実践に関する重要アップデートと最新機能の公開",
-        "2026 年 11 月の Microsoft Ignite 2026 で、Microsoft は従来の Copilot in Office から Office ...",
+        "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
       "tag": "技術・実践",
       "category_desc": "エンジニア技術・実践ノウハウ",
       "source": "Zenn (AI)",
-      "url": "https://zenn.dev/ogkj/articles/ai-blackbox-plain-text-and-humanity"
+      "url": "https://zenn.dev/kaminariume/articles/checklist-for-agent-written-procedures"
     },
     {
-      "title_ja": "Claude Code・OpenCode の API 費用を半減する実践構成（90% キャッシュ試算＆5時間制限の回避）",
+      "title_ja": "温泉は「成分の数値」で探せる — Ynosisの紹介",
       "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
         "技術・実践に関する重要アップデートと最新機能の公開",
-        "Claude Code や OpenCode、Codex CLI を実務リポジトリで毎日回していると、次の 2 つの課金の壁にぶつかります。 月額プラン（Pro...",
+        "みなさんは、温泉をどうやって探していますか？ 「硫黄泉に入りたい」「とろとろのお湯がいい」といった泉質名（温泉の分類の名前）や、実際に入った人の感想をもとに選ぶ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
       "tag": "技術・実践",
       "category_desc": "エンジニア技術・実践ノウハウ",
       "source": "Zenn (AI)",
-      "url": "https://zenn.dev/proxystacks/articles/e37b09a305606c"
+      "url": "https://zenn.dev/ynosis/articles/2c1425aa9bf1f6"
     },
     {
-      "title_ja": "M4 Mac mini (16GB) で 27B ローカルLLMを +57.4% 高速化・メモリ -90.1% 化したハイブリッド運用",
+      "title_ja": "CLAUDE.mdは本当に守られるのか。「ルールファイルは盾ではない」を自分の運用で検証した",
       "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
         "技術・実践に関する重要アップデートと最新機能の公開",
-        "本記事は SiliconBench の実測ベンチマークをもとに作成した Zenn ダイジェスト版です。詳細な測定環境・比較表・周辺設計を含む完全版は末尾のリンク...",
+        "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries(...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
       "tag": "技術・実践",
       "category_desc": "エンジニア技術・実践ノウハウ",
       "source": "Zenn (AI)",
-      "url": "https://zenn.dev/auto_tool_lab/articles/m4-mac-mini-16gb-27b-llm-hybrid-tuning"
+      "url": "https://zenn.dev/matsushima_a/articles/day-061-markdown-is-not-a-firewall"
     }
   ]
 }
