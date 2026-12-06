@@ -1,89 +1,61 @@
 {
-  "updated_at": "2026/12/05 11:47 JST",
+  "updated_at": "2026/12/06 11:07 JST",
   "articles": [
     {
-      "title_ja": "Pillsbury is rethinking access to its collective legal knowledge",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/business/customer-stories/pillsbury"
-    },
-    {
-      "title_ja": "we measure alignmentの仕組みと解説",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "We measure alignment through static evals, monitoring during training and deploy...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/how-we-measure-alignment"
-    },
-    {
-      "title_ja": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities ...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/business/customer-stories/intuit"
-    },
-    {
-      "title_ja": "Sierra completes 3 months of work in 2 days with Codex",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "Sierra uses Codex to build and scale an internal AI platform that helps employee...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 4,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    },
-    {
       "title_ja": "Expanding AI access for California’s public servants",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
         "Eligible California state and local agencies can get ChatGPT Enterprise with no ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
-      "importance": 4,
+      "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
       "url": "https://openai.com/index/expanding-ai-access-california-government"
     },
     {
+      "title_ja": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "OpenAI and Anthropic report weaknesses in some cryptography used online and supp...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 5,
+      "tag": "ChatGPT / OpenAI",
+      "category_desc": "一次情報・公式",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
       "title_ja": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
-      "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "Claude / Anthropicに関する重要アップデートと最新機能の公開",
         "Anthropic files S-1 with the SEC for proposed initial public offering Today, Ant...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 5,
+      "tag": "Claude / Anthropic",
+      "category_desc": "一次情報・公式",
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/news/s1-sec"
+    },
+    {
+      "title_ja": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "Claude / Anthropicに関する重要アップデートと最新機能の公開",
+        "Joint statement from Anthropic and OpenAI on recent advances in cryptography...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 4,
       "tag": "Claude / Anthropic",
       "category_desc": "一次情報・公式",
       "source": "Anthropic News",
-      "url": "https://www.anthropic.com/news/s1-sec"
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
       "title_ja": "Joint statement on transition to post-quantum cryptography",
@@ -98,20 +70,6 @@
       "category_desc": "一次情報・公式",
       "source": "Anthropic News",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-    },
-    {
-      "title_ja": "Anthropic 発表: closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-      "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
-      "points": [
-        "Claude / Anthropicに関する重要アップデートと最新機能の公開",
-        "Anthropic announces closing of initial public offering, including full exercise ...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 4,
-      "tag": "Claude / Anthropic",
-      "category_desc": "一次情報・公式",
-      "source": "Anthropic News",
-      "url": "https://www.anthropic.com/news/ipo-close"
     },
     {
       "title_ja": "Ignite 2026: Building the frontier ecosystem",
@@ -156,60 +114,102 @@
       "url": "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/"
     },
     {
-      "title_ja": "AI人事評価とは？任せてよい工程とメリット・注意点、プロンプト例を解説！",
-      "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内トレンドに関する重要アップデートと最新機能の公開",
-        "<p>AI&#20154;&#20107;&#35413;&#20385;&#12392;&#12399;&#12289;&#30446;&#27161;&#3...",
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内トレンド",
-      "category_desc": "国内ニュース・トレンド",
-      "source": "AINOW",
-      "url": "https://ainow.ai/2026/12/04/278589/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e4%25ba%25ba%25e4%25ba%258b%25e8%25a9%2595%25e4%25be%25a1%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bb%25bb%25e3%2581%259b%25e3%2581%25a6%25e3%2582%2588%25e3%2581%2584%25e5%25b7%25a5%25e7%25a8%258b%25e3%2581%25a8%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2583%25bb%25e6%25b3%25a8%25e6%2584%258f"
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/"
     },
     {
-      "title_ja": "AI人材育成の進め方を5ステップで解説！階層別の育成方法と成功のコツ",
-      "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "始動した「約3兆円」の新データセンター計画　“政府戦略”に基づき展開、建設地は？",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内トレンドに関する重要アップデートと最新機能の公開",
-        "<p>AI&#20154;&#26448;&#32946;&#25104;&#12392;&#12399;&#12289;&#33258;&#31038;&#1...",
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "データセンター事業者のAirTrunkが、日本国内に約3兆円を投じてデータセンターを新設することが分かった。政府の戦略に基づき、複数エリアに建設する。...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内トレンド",
-      "category_desc": "国内ニュース・トレンド",
-      "source": "AINOW",
-      "url": "https://ainow.ai/2026/12/04/278611/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e4%25ba%25ba%25e6%259d%2590%25e8%2582%25b2%25e6%2588%2590%25e3%2581%25ae%25e9%2580%25b2%25e3%2582%2581%25e6%2596%25b9%25e3%2582%25925%25e3%2582%25b9%25e3%2583%2586%25e3%2583%2583%25e3%2583%2597%25e3%2581%25a7%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e9%259a%258e%25e5%25b1%25a4%25e5%2588%25a5%25e3%2581%25ae"
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html"
     },
     {
-      "title_ja": "AI書類選考で採用を効率化する方法とメリット・注意点・導入手順を解説",
-      "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "AWSとOpenAIが協力してFDEを展開へ",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内トレンドに関する重要アップデートと最新機能の公開",
-        "<p>&#24540;&#21215;&#26360;&#39006;&#12398;&#30906;&#35469;&#12395;&#36861;&#124...",
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内トレンド",
-      "category_desc": "国内ニュース・トレンド",
-      "source": "AINOW",
-      "url": "https://ainow.ai/2026/12/04/278623/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e6%259b%25b8%25e9%25a1%259e%25e9%2581%25b8%25e8%2580%2583%25e3%2581%25a7%25e6%258e%25a1%25e7%2594%25a8%25e3%2582%2592%25e5%258a%25b9%25e7%258e%2587%25e5%258c%2596%25e3%2581%2599%25e3%2582%258b%25e6%2596%25b9%25e6%25b3%2595%25e3%2581%25a8%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2583%25bb%25e6%25b3%25a8"
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/"
     },
     {
-      "title_ja": "2026 – A year in recap – Windows Accessibility",
+      "title_ja": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html"
+    },
+    {
+      "title_ja": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html"
+    },
+    {
+      "title_ja": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
+    },
+    {
+      "title_ja": "Announcing new builds for 4 December 2026",
       "headline": "Windows Blogによる最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
         "Copilot / Windowsに関する重要アップデートと最新機能の公開",
-        "<p>On this International Day of Persons with Disabilities, we are reflecting on ...",
+        "<p>Hello Windows Insiders,</p> <p>Today, we’re releasing new Windows 11 Insider ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
       "tag": "Copilot / Windows",
       "category_desc": "一次情報・PC",
       "source": "Windows Blog",
-      "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/"
+      "url": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/"
     }
   ]
 }
