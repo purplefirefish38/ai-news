@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026/12/06 11:07 JST",
+  "updated_at": "2026/12/07 11:18 JST",
   "articles": [
-    {
-      "title_ja": "Expanding AI access for California’s public servants",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "Eligible California state and local agencies can get ChatGPT Enterprise with no ...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
-    },
     {
       "title_ja": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
@@ -30,28 +16,14 @@
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     },
     {
-      "title_ja": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+      "title_ja": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
       "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "Claude / Anthropicに関する重要アップデートと最新機能の公開",
-        "Anthropic files S-1 with the SEC for proposed initial public offering Today, Ant...",
+        "Joint statement from Anthropic and OpenAI on recent advances in cryptography We'...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 5,
-      "tag": "Claude / Anthropic",
-      "category_desc": "一次情報・公式",
-      "source": "Anthropic News",
-      "url": "https://www.anthropic.com/news/s1-sec"
-    },
-    {
-      "title_ja": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
-      "points": [
-        "Claude / Anthropicに関する重要アップデートと最新機能の公開",
-        "Joint statement from Anthropic and OpenAI on recent advances in cryptography...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 4,
       "tag": "Claude / Anthropic",
       "category_desc": "一次情報・公式",
       "source": "Anthropic News",
@@ -59,17 +31,31 @@
     },
     {
       "title_ja": "Joint statement on transition to post-quantum cryptography",
-      "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "Claude / Anthropicに関する重要アップデートと最新機能の公開",
         "Joint statement on transition to post-quantum cryptography...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 5,
+      "tag": "Claude / Anthropic",
+      "category_desc": "一次情報・公式",
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "title_ja": "Anthropic 発表: closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+      "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "Claude / Anthropicに関する重要アップデートと最新機能の公開",
+        "Anthropic announces closing of initial public offering, including full exercise ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 4,
       "tag": "Claude / Anthropic",
       "category_desc": "一次情報・公式",
       "source": "Anthropic News",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+      "url": "https://www.anthropic.com/news/ipo-close"
     },
     {
       "title_ja": "Ignite 2026: Building the frontier ecosystem",
@@ -114,102 +100,116 @@
       "url": "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/"
     },
     {
-      "title_ja": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
+      "title_ja": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
       "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
         "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。...",
+        "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
       "tag": "国内ビジネス",
       "category_desc": "国内ニュース・導入事例",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/"
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/"
     },
     {
-      "title_ja": "始動した「約3兆円」の新データセンター計画　“政府戦略”に基づき展開、建設地は？",
+      "title_ja": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
       "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
         "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "データセンター事業者のAirTrunkが、日本国内に約3兆円を投じてデータセンターを新設することが分かった。政府の戦略に基づき、複数エリアに建設する。...",
+        "英秘密情報部（MI6）のメトレウェリ長官は、カタールのドーハ・フォーラムで演説し、AIの「再帰的自己改善」（RSI）が目前に迫り、広範なサイバー混乱が起きる恐れ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
       "tag": "国内ビジネス",
       "category_desc": "国内ニュース・導入事例",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html"
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/"
     },
     {
-      "title_ja": "AWSとOpenAIが協力してFDEを展開へ",
+      "title_ja": "プロンプトより先に、キャラクターの「引き継ぎ情報」を作る",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "画像生成の指示を何度も書き直す前に、キャラクターの何を残すのかを記録しておくと、作業の次の一手が見えやすくなります。大切なのは長い設定資料ではありません。固定す...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/ainewscenter/articles/62fc11f37dbd8a"
+    },
+    {
+      "title_ja": "なぜ、「AIのせいでIT求人が減って新人エンジニアが育たない」という嘘が世間で口にされるのか？",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "2025年以降、生成AIの実用化が急速に進み、IT業界における新人の採用が減少しています。これに伴い、「新人に担当させる仕事がAIに奪われると、将来の優秀なエン...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/pdfractal/articles/27f76cba57ec42"
+    },
+    {
+      "title_ja": "どの環境でも同じ人格のAIと話す。ペルソナの指示が、指示どおりに効かなかった記録",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/kaminariume/articles/same-persona-across-agent-envs"
+    },
+    {
+      "title_ja": "Claude Code「今後確認しない」の意外なワナ　公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
       "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
         "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。...",
+        "AIコーディングエージェントの設定ファイル、作業履歴、プロンプトに残っていた認証情報が、この1カ月で相次いで漏えいした。エージェントに渡した認証情報はどこに保存...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
       "tag": "国内ビジネス",
       "category_desc": "国内ニュース・導入事例",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/"
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html"
     },
     {
-      "title_ja": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "AIエージェントの無限ループを3回で検出する：チェックポイント脱出とPython実装",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "AI エージェントが「同じ失敗を延々と繰り返す」問題は、モデルの根気ではなくループの定義をコードが持っていないことが原因です。回数上限やタイムアウトで切ると、進...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/gospel/articles/ai-agent-loop-checkpoint-escape"
     },
     {
-      "title_ja": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "警告10時間遅れで$76K請求？AIの“使いすぎ”と守りの話",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "2026年12月5日（土）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日はAIの「お金」と「...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html"
-    },
-    {
-      "title_ja": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
-      "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
-    },
-    {
-      "title_ja": "Announcing new builds for 4 December 2026",
-      "headline": "Windows Blogによる最新の注目発表です（注目度: ⭐⭐⭐）。",
-      "points": [
-        "Copilot / Windowsに関する重要アップデートと最新機能の公開",
-        "<p>Hello Windows Insiders,</p> <p>Today, we’re releasing new Windows 11 Insider ...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 3,
-      "tag": "Copilot / Windows",
-      "category_desc": "一次情報・PC",
-      "source": "Windows Blog",
-      "url": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261205"
     }
   ]
 }
