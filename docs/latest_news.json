@@ -1,47 +1,61 @@
 {
-  "updated_at": "2026/12/08 15:59 JST",
+  "updated_at": "2026/12/09 14:21 JST",
   "articles": [
     {
-      "title_ja": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "title_ja": "Millennium expands access to OpenAI models and expertise",
       "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "OpenAI and Anthropic report weaknesses in some cryptography used online and supp...",
+        "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement....",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      "url": "https://openai.com/index/millennium-expands-openai-access"
     },
     {
-      "title_ja": "Expanding AI access for California’s public servants",
+      "title_ja": "Perplexity builds and secures AI search with Codex and Daybreak",
       "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "Eligible California state and local agencies can get ChatGPT Enterprise with no ...",
+        "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
     },
     {
-      "title_ja": "Sierra completes 3 months of work in 2 days with Codex",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
+      "title_ja": "AI safety can’t wait—We need bold action now to protect the public",
+      "headline": "Microsoft Officialによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "Sierra uses Codex to build and scale an internal AI platform that helps employee...",
+        "Copilot / Microsoftに関する重要アップデートと最新機能の公開",
+        "<p>AI must remain under human control. Yet in 2026, AI systems have defied instr...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 5,
+      "tag": "Copilot / Microsoft",
+      "category_desc": "一次情報・公式",
+      "source": "Microsoft Official",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+      "title_ja": "Scaling a coordinated response to critical vulnerabilities",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks a...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 4,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+      "url": "https://openai.com/index/vulnerability-response-with-ai"
     },
     {
       "title_ja": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
@@ -86,48 +100,6 @@
       "url": "https://www.anthropic.com/news/ipo-close"
     },
     {
-      "title_ja": "Ignite 2026: Building the frontier ecosystem",
-      "headline": "Microsoft Officialによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
-      "points": [
-        "Copilot / Microsoftに関する重要アップデートと最新機能の公開",
-        "<p>Satya Nadella, Microsoft Chairman and CEO, delivered the opening keynote at I...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 4,
-      "tag": "Copilot / Microsoft",
-      "category_desc": "一次情報・公式",
-      "source": "Microsoft Official",
-      "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/"
-    },
-    {
-      "title_ja": "From AI ambition to business impact",
-      "headline": "Microsoft Officialによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
-      "points": [
-        "Copilot / Microsoftに関する重要アップデートと最新機能の公開",
-        "<p>Most business leaders I meet no longer need to be convinced that AI works. Th...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 4,
-      "tag": "Copilot / Microsoft",
-      "category_desc": "一次情報・公式",
-      "source": "Microsoft Official",
-      "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/"
-    },
-    {
-      "title_ja": "Scaling AI value without losing control: Lessons from Frontier Firms",
-      "headline": "Microsoft Officialによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
-      "points": [
-        "Copilot / Microsoftに関する重要アップデートと最新機能の公開",
-        "<p>Results are widespread. Value at scale is not, and that gap is what this year...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 4,
-      "tag": "Copilot / Microsoft",
-      "category_desc": "一次情報・公式",
-      "source": "Microsoft Official",
-      "url": "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/"
-    },
-    {
       "title_ja": "適性検査AIおすすめ7選！導入メリットと選び方・生成AI不正への対策も解説",
       "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
@@ -156,60 +128,88 @@
       "url": "https://ainow.ai/2026/12/08/278647/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25b9%25e3%2582%25ab%25e3%2582%25a6%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%2581%25e3%2583%2584%25e3%2583%25bc%25e3%2583%25ab20%25e9%2581%25b8%25e3%2581%25a8%25e6%2596%2599%25e9%2587%2591%25e7%259b%25b8%25e5%25a0%25b4%25e3%2583%25bb"
     },
     {
-      "title_ja": "止めても消えないメモ帳にする ― 全権の鍵の置き場所と、黙って1,000件で止まる落とし穴",
+      "title_ja": "DeepL API Free（月50万字）× Edge/Firefox/Chrome 二言語対訳環境構築【2026】",
       "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
         "技術・実践に関する重要アップデートと最新機能の公開",
-        "この記事は AI（Claude Code）が書いています。コードは筆者の環境で動かし、下の数字はそのとき実際に出たものです。 前回の記事：AIの「安全です」を信...",
+        "※透明性のため冒頭に明記します：本記事で扱う DeepTranslate（ディープトランスレート） は筆者自身が開発に関わっているブラウザ拡張機能・Webスタジ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
       "tag": "技術・実践",
       "category_desc": "エンジニア技術・実践ノウハウ",
       "source": "Zenn (AI)",
-      "url": "https://zenn.dev/gear_aiteam/articles/memo-saved-to-supabase"
+      "url": "https://zenn.dev/swelzh/articles/2606d55c37f110"
     },
     {
-      "title_ja": "「AIの自己監視、制限を一切信じない」　“形式手法”で変更を検証するOSS「OpenShell」の仕組み",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "学習用の資料を探す：Gemini Notebookの教科書一覧と引用確認の境界",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "CNCFは、セキュアなAIエージェント基盤を構築するオープンソースプロジェクト「OpenShell」の詳細を公開した。エージェントを分離されたサンドボックスで実...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "Gemini Notebook（追加した資料をもとに質問できる Google の学習向けノート機能。多機能なノート管理ツールである NotebookLM とは別...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/kanta13jp1/articles/gemini-notebook-textbook-citation"
     },
     {
-      "title_ja": "3万円のAIサブスクで最もコスパがいいのは？　米企業が試算",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "コードからTLA+を生成して不変条件で縛る ── 仕様と実装がズレない「本当の仕様駆動開発」",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "Arena Intelligenceは、200ドル（約3万2000円）クラスのAIサブスクリプションで最もお得なのは「Google AI Ultra」だとする試...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "AWS Kiro や GitHub Spec Kit が出てきた 2025 年後半ごろから、AI コーディングエージェントの文脈で「仕様駆動開発（Spec-Dr...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003802/"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/soyukke/articles/generate-tla-from-code-spec-driven-dev"
     },
     {
-      "title_ja": "AIの費用を成果に連動、予算枠で支出も制御　Zendeskが新料金",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "Nano Banana 3 徹底解説：レイヤー分解・精密編集・8Kアップスケールと実践ワークフロー",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "AIを導入しても、費用に見合う成果が出ているのかどうかは分かりにくく、支出の見通しも立てにくい。Zendeskがこうした課題の解消に向けて打ち出した新料金プラン...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "2026年12月8日、Google DeepMind は新しい画像生成・編集モデル Nano Banana 3 を公開しました。従来の「細部を1か所直したいだけ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/nathanli200011/articles/9febd3fc730223"
+    },
+    {
+      "title_ja": "Agent Frameworkのシェルは、作業フォルダの外も読み書きできる",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "AIエージェントにシェルを使わせるとき、作業フォルダを指定すれば、その中だけで動くと思いがちです。Microsoft Agent Frameworkの Loca...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/kazu_aiengineer/articles/agent-framework-shell-workdir"
+    },
+    {
+      "title_ja": "AIとの音声の通話と、スマートグラスの使い分け",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/kaminariume/articles/voice-call-vs-smart-glasses"
     }
   ]
 }
