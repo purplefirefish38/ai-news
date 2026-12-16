@@ -1,57 +1,15 @@
 {
-  "updated_at": "2026/12/16 00:18 JST",
+  "updated_at": "2026/12/16 18:26 JST",
   "articles": [
     {
-      "title_ja": "teams across MIXI build software with Codexの仕組みと解説",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "MIXI uses Codex to test mobile games and build tools across teams. One employee ...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/business/customer-stories/mixi-codex"
-    },
-    {
-      "title_ja": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "From her first pull request to an animation that customers love, Isabella Wang u...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
-    },
-    {
-      "title_ja": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "Ollive AI is building an insurance layer for AI liability using the Decisions AP...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
-    },
-    {
       "title_ja": "Preserving human understanding in the age of superintelligence",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
         "OpenAI outlines how it plans to keep AI research under human direction and why i...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
-      "importance": 4,
+      "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
@@ -59,13 +17,13 @@
     },
     {
       "title_ja": "Meet Skydive",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
         "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voi...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
-      "importance": 4,
+      "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
@@ -73,13 +31,13 @@
     },
     {
       "title_ja": "Is insurance the answer?",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
         "Dean Ball explores how insurers could use independent assessments to price the r...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
-      "importance": 4,
+      "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
@@ -114,6 +72,48 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027"
     },
     {
+      "title_ja": "Meesho lets AI clear low-risk pull requestsの仕組みと解説",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 4,
+      "tag": "ChatGPT / OpenAI",
+      "category_desc": "一次情報・公式",
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    },
+    {
+      "title_ja": "The judgement bubble",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leav...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 4,
+      "tag": "ChatGPT / OpenAI",
+      "category_desc": "一次情報・公式",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/the-judgement-bubble"
+    },
+    {
+      "title_ja": "Dynamic Weird Machine Programming",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 4,
+      "tag": "ChatGPT / OpenAI",
+      "category_desc": "一次情報・公式",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
       "title_ja": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
       "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
       "points": [
@@ -128,32 +128,32 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "title_ja": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "title_ja": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
       "points": [
         "Claude / Anthropicに関する重要アップデートと最新機能の公開",
-        "Updating the alignment and AI R&D risk assessments from our August Risk Report...",
+        "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s w...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 4,
       "tag": "Claude / Anthropic",
       "category_desc": "一次情報・公式",
       "source": "Anthropic News",
-      "url": "https://www.anthropic.com/news/risk-report-updates"
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
     },
     {
-      "title_ja": "Joint statement on transition to post-quantum cryptography",
+      "title_ja": "Policy principles for embedding independent evaluators in frontier AI companies",
       "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
       "points": [
         "Claude / Anthropicに関する重要アップデートと最新機能の公開",
-        "Joint statement on transition to post-quantum cryptography...",
+        "Policy principles for embedding independent evaluators in frontier AI companies...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 4,
       "tag": "Claude / Anthropic",
       "category_desc": "一次情報・公式",
       "source": "Anthropic News",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
     },
     {
       "title_ja": "AI safety can’t wait—We need bold action now to protect the public",
@@ -198,18 +198,18 @@
       "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/"
     },
     {
-      "title_ja": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
-      "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "More control for developers over focus, media, and performance in complex web apps",
+      "headline": "Windows Blogによる最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内トレンドに関する重要アップデートと最新機能の公開",
-        "<p>&#12510;&#12523;&#12481;&#12456;&#12540;&#12472;&#12455;&#12531;&#12488;&#123...",
+        "Copilot / Windowsに関する重要アップデートと最新機能の公開",
+        "<p>Imagine you're typing into a search box when a customer support chat finishes...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内トレンド",
-      "category_desc": "国内ニュース・トレンド",
-      "source": "AINOW",
-      "url": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595"
+      "tag": "Copilot / Windows",
+      "category_desc": "一次情報・PC",
+      "source": "Windows Blog",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/"
     }
   ]
 }
