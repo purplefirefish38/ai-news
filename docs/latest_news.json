@@ -1,47 +1,75 @@
 {
-  "updated_at": "2026/12/21 09:14 JST",
+  "updated_at": "2026/12/22 11:34 JST",
   "articles": [
     {
-      "title_ja": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "title_ja": "【新発表】GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex ...",
+        "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability res...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
-      "url": "https://openai.com/index/human-oversight-of-ai-research"
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
-      "title_ja": "we built Intelligent UI in ChatGPTの仕組みと解説",
+      "title_ja": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format,...",
+        "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     },
     {
-      "title_ja": "【新発表】GPT-Live-1.2 with full-duplex video",
+      "title_ja": "The next generation of game development",
       "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can s...",
+        "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      "url": "https://openai.com/index/next-generation-game-development"
+    },
+    {
+      "title_ja": "GPT-Ada helps physicists make progress on decades-old problems",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "<p>In two preprints, physicists describe how GPT-Ada helped them model an accele...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 4,
+      "tag": "ChatGPT / OpenAI",
+      "category_desc": "一次情報・公式",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "title_ja": "【新発表】OpenAI Voyager",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "<p>OpenAI Voyager is a new program giving companies and researchers access to th...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 4,
+      "tag": "ChatGPT / OpenAI",
+      "category_desc": "一次情報・公式",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/voyager"
     },
     {
       "title_ja": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
@@ -58,6 +86,20 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
+      "title_ja": "Piloting a speed limit on AI self-improvement",
+      "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "Claude / Anthropicに関する重要アップデートと最新機能の公開",
+        "Piloting a speed limit on AI self-improvement...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 4,
+      "tag": "Claude / Anthropic",
+      "category_desc": "一次情報・公式",
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
       "title_ja": "Expanding our safeguards on AI research",
       "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
       "points": [
@@ -70,20 +112,6 @@
       "category_desc": "一次情報・公式",
       "source": "Anthropic News",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-    },
-    {
-      "title_ja": "Advancing the Model Hardware Standard with Arm",
-      "headline": "Anthropic Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
-      "points": [
-        "Claude / Anthropicに関する重要アップデートと最新機能の公開",
-        "Advancing the Model Hardware Standard with Arm...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 4,
-      "tag": "Claude / Anthropic",
-      "category_desc": "一次情報・公式",
-      "source": "Anthropic News",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
     },
     {
       "title_ja": "AI safety can’t wait—We need bold action now to protect the public",
@@ -128,88 +156,60 @@
       "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/"
     },
     {
-      "title_ja": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
-      "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mou...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/"
-    },
-    {
-      "title_ja": "AIで新卒採用は減少する？業界別データと企業が取るべき採用戦略",
+      "title_ja": "離職防止AIの活用法を解説！予兆検知の仕組み・ツール比較と導入の注意点",
       "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
         "国内トレンドに関する重要アップデートと最新機能の公開",
-        "<p>&#12300;AI&#12391;&#26032;&#21330;&#25505;&#29992;&#12364;&#28187;&#12387;&#1...",
+        "<p>&#38626;&#32887;&#38450;&#27490;AI&#12392;&#12399;&#12289;&#21220;&#24608;&#1...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
       "tag": "国内トレンド",
       "category_desc": "国内ニュース・トレンド",
       "source": "AINOW",
-      "url": "https://ainow.ai/2026/12/19/278708/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2581%25a7%25e6%2596%25b0%25e5%258d%2592%25e6%258e%25a1%25e7%2594%25a8%25e3%2581%25af%25e6%25b8%259b%25e5%25b0%2591%25e3%2581%2599%25e3%2582%258b%25ef%25bc%259f%25e6%25a5%25ad%25e7%2595%258c%25e5%2588%25a5%25e3%2583%2587%25e3%2583%25bc%25e3%2582%25bf%25e3%2581%25a8%25e4%25bc%2581%25e6%25a5%25ad%25e3%2581%258c%25e5%258f%2596"
+      "url": "https://ainow.ai/2026/12/21/278714/?utm_source=rss&utm_medium=rss&utm_campaign=%25e9%259b%25a2%25e8%2581%25b7%25e9%2598%25b2%25e6%25ad%25a2ai%25e3%2581%25ae%25e6%25b4%25bb%25e7%2594%25a8%25e6%25b3%2595%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e4%25ba%2588%25e5%2585%2586%25e6%25a4%259c%25e7%259f%25a5%25e3%2581%25ae%25e4%25bb%2595%25e7%25b5%2584%25e3%2581%25bf%25e3%2583%25bb%25e3%2583%2584"
     },
     {
-      "title_ja": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "Geminiエージェントとは？3種類の違いと日本での使い方・料金を解説",
+      "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料...",
+        "国内トレンドに関する重要アップデートと最新機能の公開",
+        "<p>Gemini&#12456;&#12540;&#12472;&#12455;&#12531;&#12488;&#12392;&#12399;&#12289...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/"
+      "tag": "国内トレンド",
+      "category_desc": "国内ニュース・トレンド",
+      "source": "AINOW",
+      "url": "https://ainow.ai/2026/12/22/278726/?utm_source=rss&utm_medium=rss&utm_campaign=gemini%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f3%25e7%25a8%25ae%25e9%25a1%259e%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2581%25a8%25e6%2597%25a5%25e6%259c%25ac%25e3%2581%25a7%25e3%2581%25ae%25e4%25bd%25bf%25e3%2581%2584"
     },
     {
-      "title_ja": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "Announcing Experimental (26H1) build for 21 December 2026",
+      "headline": "Windows Blogによる最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用...",
+        "Copilot / Windowsに関する重要アップデートと最新機能の公開",
+        "<p>Hello Windows Insiders,</p> <p>Today, we’re releasing a new Windows 11 Inside...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/"
+      "tag": "Copilot / Windows",
+      "category_desc": "一次情報・PC",
+      "source": "Windows Blog",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/"
     },
     {
-      "title_ja": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "Closing out 2026 with gratitude to the Windows Insider community",
+      "headline": "Windows Blogによる最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっ...",
+        "Copilot / Windowsに関する重要アップデートと最新機能の公開",
+        "<p><span>Hello Windows Insiders,</span><span> </span></p> <p><span>In March, </s...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/"
-    },
-    {
-      "title_ja": "AIで個人情報保護法をデバッグ",
-      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
-      "points": [
-        "技術・実践に関する重要アップデートと最新機能の公開",
-        "GitHubで日本の法律が公開されているのを見つけた。これをきっかけに、法律をコンピューターで検証するためのモデルを開発した。 AIに業務を任せるには、法律に従...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 3,
-      "tag": "技術・実践",
-      "category_desc": "エンジニア技術・実践ノウハウ",
-      "source": "Zenn (AI)",
-      "url": "https://zenn.dev/memory_stuff/articles/appi-formal-verification"
+      "tag": "Copilot / Windows",
+      "category_desc": "一次情報・PC",
+      "source": "Windows Blog",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/"
     }
   ]
 }
