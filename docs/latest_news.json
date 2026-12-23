@@ -1,34 +1,6 @@
 {
-  "updated_at": "2026/12/22 11:34 JST",
+  "updated_at": "2026/12/23 10:05 JST",
   "articles": [
-    {
-      "title_ja": "【新発表】GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability res...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-    },
-    {
-      "title_ja": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together ...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-    },
     {
       "title_ja": "The next generation of game development",
       "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
@@ -45,13 +17,13 @@
     },
     {
       "title_ja": "GPT-Ada helps physicists make progress on decades-old problems",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
         "<p>In two preprints, physicists describe how GPT-Ada helped them model an accele...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
-      "importance": 4,
+      "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
@@ -59,17 +31,59 @@
     },
     {
       "title_ja": "【新発表】OpenAI Voyager",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
         "<p>OpenAI Voyager is a new program giving companies and researchers access to th...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 5,
+      "tag": "ChatGPT / OpenAI",
+      "category_desc": "一次情報・公式",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "title_ja": "Opening an OpenAI Office in Canada",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian c...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 4,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
-      "url": "https://openai.com/index/voyager"
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+      "title_ja": "An update on OpenAI’s approach to safety cases",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "<p>OpenAI uses safety cases to decide when to start or pause a training run. We ...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 4,
+      "tag": "ChatGPT / OpenAI",
+      "category_desc": "一次情報・公式",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "title_ja": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger f...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 4,
+      "tag": "ChatGPT / OpenAI",
+      "category_desc": "一次情報・公式",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
       "title_ja": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
@@ -154,20 +168,6 @@
       "category_desc": "一次情報・公式",
       "source": "Microsoft Official",
       "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/"
-    },
-    {
-      "title_ja": "離職防止AIの活用法を解説！予兆検知の仕組み・ツール比較と導入の注意点",
-      "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
-      "points": [
-        "国内トレンドに関する重要アップデートと最新機能の公開",
-        "<p>&#38626;&#32887;&#38450;&#27490;AI&#12392;&#12399;&#12289;&#21220;&#24608;&#1...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 3,
-      "tag": "国内トレンド",
-      "category_desc": "国内ニュース・トレンド",
-      "source": "AINOW",
-      "url": "https://ainow.ai/2026/12/21/278714/?utm_source=rss&utm_medium=rss&utm_campaign=%25e9%259b%25a2%25e8%2581%25b7%25e9%2598%25b2%25e6%25ad%25a2ai%25e3%2581%25ae%25e6%25b4%25bb%25e7%2594%25a8%25e6%25b3%2595%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e4%25ba%2588%25e5%2585%2586%25e6%25a4%259c%25e7%259f%25a5%25e3%2581%25ae%25e4%25bb%2595%25e7%25b5%2584%25e3%2581%25bf%25e3%2583%25bb%25e3%2583%2584"
     },
     {
       "title_ja": "Geminiエージェントとは？3種類の違いと日本での使い方・料金を解説",
