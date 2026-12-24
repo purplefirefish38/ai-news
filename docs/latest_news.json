@@ -1,71 +1,15 @@
 {
-  "updated_at": "2026/12/23 10:05 JST",
+  "updated_at": "2026/12/24 10:13 JST",
   "articles": [
     {
-      "title_ja": "The next generation of game development",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/next-generation-game-development"
-    },
-    {
-      "title_ja": "GPT-Ada helps physicists make progress on decades-old problems",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "<p>In two preprints, physicists describe how GPT-Ada helped them model an accele...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/gpt-ada-physics"
-    },
-    {
-      "title_ja": "【新発表】OpenAI Voyager",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "<p>OpenAI Voyager is a new program giving companies and researchers access to th...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 5,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/voyager"
-    },
-    {
-      "title_ja": "Opening an OpenAI Office in Canada",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
-      "points": [
-        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
-        "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian c...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 4,
-      "tag": "ChatGPT / OpenAI",
-      "category_desc": "一次情報・公式",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
-    },
-    {
       "title_ja": "An update on OpenAI’s approach to safety cases",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
         "<p>OpenAI uses safety cases to decide when to start or pause a training run. We ...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
-      "importance": 4,
+      "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
@@ -73,17 +17,31 @@
     },
     {
       "title_ja": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐）。",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
       "points": [
         "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
         "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger f...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
-      "importance": 4,
+      "importance": 5,
       "tag": "ChatGPT / OpenAI",
       "category_desc": "一次情報・公式",
       "source": "OpenAI News",
       "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "title_ja": "Animating worlds",
+      "headline": "OpenAI Newsによる最新の注目発表です（注目度: ⭐⭐⭐⭐⭐）。",
+      "points": [
+        "ChatGPT / OpenAIに関する重要アップデートと最新機能の公開",
+        "<p>A deeper preview of how artists can use AI to create and refine fully editabl...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 5,
+      "tag": "ChatGPT / OpenAI",
+      "category_desc": "一次情報・公式",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/animating-worlds"
     },
     {
       "title_ja": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
@@ -170,46 +128,88 @@
       "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/"
     },
     {
-      "title_ja": "Geminiエージェントとは？3種類の違いと日本での使い方・料金を解説",
-      "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内トレンドに関する重要アップデートと最新機能の公開",
-        "<p>Gemini&#12456;&#12540;&#12472;&#12455;&#12531;&#12488;&#12392;&#12399;&#12289...",
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "エディオンなんば本店で、人型ロボットが接客していた。エディオンはなぜ「売り物ではないロボット」を店舗に置いたのか。実際に見てきて、狙いを探った。...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内トレンド",
-      "category_desc": "国内ニュース・トレンド",
-      "source": "AINOW",
-      "url": "https://ainow.ai/2026/12/22/278726/?utm_source=rss&utm_medium=rss&utm_campaign=gemini%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f3%25e7%25a8%25ae%25e9%25a1%259e%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2581%25a8%25e6%2597%25a5%25e6%259c%25ac%25e3%2581%25a7%25e3%2581%25ae%25e4%25bd%25bf%25e3%2581%2584"
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html"
     },
     {
-      "title_ja": "Announcing Experimental (26H1) build for 21 December 2026",
-      "headline": "Windows Blogによる最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "Copilot / Windowsに関する重要アップデートと最新機能の公開",
-        "<p>Hello Windows Insiders,</p> <p>Today, we’re releasing a new Windows 11 Inside...",
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "Copilot / Windows",
-      "category_desc": "一次情報・PC",
-      "source": "Windows Blog",
-      "url": "https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/"
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/"
     },
     {
-      "title_ja": "Closing out 2026 with gratitude to the Windows Insider community",
-      "headline": "Windows Blogによる最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "AI生成写真の「プラスチック肌・黄ばみ・EXIF欠落」を2K実写化する光学パイプラインとブラウザ側sRGBキャリブレーション設計",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "Copilot / Windowsに関する重要アップデートと最新機能の公開",
-        "<p><span>Hello Windows Insiders,</span><span> </span></p> <p><span>In March, </s...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "AIで生成した人物写真や3Dゲーム画面を「本物のカメラ写真のように自然に見せる（AI to Real）」処理は、単に高解像度化（アップスケール）するだけでは解決...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "Copilot / Windows",
-      "category_desc": "一次情報・PC",
-      "source": "Windows Blog",
-      "url": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/edittextimage/articles/8c7ab1a11cc1e8"
+    },
+    {
+      "title_ja": "Claude Code でスクラムを参考にした開発チームを作ってみた",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "AI に開発させるワークフローを、スプリントを回すたびに少しずつ良くしていきたい。そう考えて、スクラムの進め方を参考にした Claude Code の開発チーム...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/kamomekun/articles/3011fa4f0cfad6"
+    },
+    {
+      "title_ja": "非エンジニアのやらかし体験：サンプル投稿を消し忘れて公開した話",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "2026年12月22日、Vibe Coders Christmas Jam feat. Base44で、1時間で「Attaraiina Board（あったらいい...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/scopewest/articles/a7ba7a09043a42"
+    },
+    {
+      "title_ja": "AI時代だからこそ、自分で考え、ものづくりを楽しむ",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "生成AIが登場してから、仕事の進め方は大きく変わったと思います。 エンジニアの仕事に限った話ではありませんが、これまで時間をかけていた調査や作業をAIに任せるこ...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/4no/articles/3ba5ca7ea86f26"
     }
   ]
 }
