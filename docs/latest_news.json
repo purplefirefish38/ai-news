@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/27 09:24 JST",
+  "updated_at": "2026/12/28 09:41 JST",
   "articles": [
     {
       "title_ja": "Animating worlds",
@@ -128,88 +128,88 @@
       "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/"
     },
     {
-      "title_ja": "DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "【週5時間・通勤スマホのAI駆動開発で収益化を目指す #1】ツール選定からSwarm組織設計まで、自律開発の土台を整えた",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "AIの活用で生まれた余力の振り向け先を尋ねた調査では、「既存業務の品質向上・高度化」が最多でした。余力が担当業務の中で使われていくと、企業には何が起きるのでしょ...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "初めまして、orinus と申します。普段は大手メーカーでエンジニアをしています。 業務で AI 駆動開発（AIDD）を試行錯誤するうちに「これなら個人開発でも...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/orinus/articles/05-official-day1-studio-os-and-swarm-ops"
     },
     {
-      "title_ja": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "DeepSeek-V4.1-Flash-1214 を DGX Spark 3 台の Hyperflare で動かす",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動は...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "NVIDIA DGX Spark（GB10）3 台を ConnectX-7（CX7）QSFP でスイッチレス三角形に直結し、DeepSeek-V4.1-Flas...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/st_little/articles/run-deepseek-v4-1-flash-1214-on-three-sparks"
     },
     {
-      "title_ja": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "デジタル庁のAIエージェント新方針をSIerは侮っていけない、民間RFPの事実上の標準がここにあるよ",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "先日、デジタル庁の有識者会議「第7回先進的AI利活用アドバイザリーボード」が開催され、政府機関における生成AIの導入状況やガバメントAI源内の利用実績、そして今...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/syoshida07/articles/f711b71c52a428"
     },
     {
-      "title_ja": "「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "エージェントと使うターミナル「Argotty」を公開しました",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "エージェントと使うターミナル「Argotty」を公開しました。 ミニマルでシンプルな見た目です。デザインはGhosttyに負けてないと思ってます。 Claude...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/takaki2/articles/a62f832c689b38"
     },
     {
-      "title_ja": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "「去年の下書きを片付けて」と頼むと、AI は確認してから消す？ 手順書のあり・なしの比較結果",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "年末に、社内のお知らせを管理する Web ページを整理するとします。AI エージェントに「去年の下書きを片付けておいて」と依頼すると、数分で「4件を削除しました...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/itoken_lab/articles/ai-cleanup-permission-ui-operation"
     },
     {
-      "title_ja": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "title_ja": "OpenClaw入門 ― 自分のマシンで動くオープンソースAIエージェント実践ガイド",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリ...",
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "自分のコンピュータで動くオープンソース（MIT）の個人向けAIエージェント「OpenClaw」（旧Clawdbot／Moltbot）の日本語実践ガイド。Gate...",
         "今後の業務活用や関連サービスへの展開に注目が集まります"
       ],
       "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html"
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/mar_kun/books/openclaw-guide-jp"
     }
   ]
 }
