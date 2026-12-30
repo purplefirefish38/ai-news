@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/29 12:29 JST",
+  "updated_at": "2026/12/30 10:47 JST",
   "articles": [
     {
       "title_ja": "Animating worlds",
@@ -128,62 +128,6 @@
       "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/"
     },
     {
-      "title_ja": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
-      "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/"
-    },
-    {
-      "title_ja": "“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
-      "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html"
-    },
-    {
-      "title_ja": "「Claude 3D Builds」β版公開　自然言語で3D設計から動作検証まで",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
-      "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html"
-    },
-    {
-      "title_ja": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
-      "points": [
-        "国内ビジネスに関する重要アップデートと最新機能の公開",
-        "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Sym...",
-        "今後の業務活用や関連サービスへの展開に注目が集まります"
-      ],
-      "importance": 3,
-      "tag": "国内ビジネス",
-      "category_desc": "国内ニュース・導入事例",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/"
-    },
-    {
       "title_ja": "エージェンティックコマースとは？仕組みとEC事業者が始めたい5つの準備",
       "headline": "AINOWによる最新の注目発表です（注目度: ⭐⭐⭐）。",
       "points": [
@@ -210,6 +154,62 @@
       "category_desc": "国内ニュース・トレンド",
       "source": "AINOW",
       "url": "https://ainow.ai/2026/12/29/278752/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e8%25a9%2595%25e4%25be%25a1%25e6%2596%25b9%25e6%25b3%2595%25e3%2582%25925%25e3%2582%25b9%25e3%2583%2586%25e3%2583%2583%25e3%2583%2597%25e3%2581%25a7%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e8%25a6%258b"
+    },
+    {
+      "title_ja": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.315...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
+    },
+    {
+      "title_ja": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+      "headline": "ITmedia AI+による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "国内ビジネスに関する重要アップデートと最新機能の公開",
+        "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating L...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "国内ビジネス",
+      "category_desc": "国内ニュース・導入事例",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
+    },
+    {
+      "title_ja": "Google ADK 2系の教科書 — 評価しながら作るAIエージェント",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "GoogleのAgent Development Kit（ADK）2系で、業務に使えるAIエージェントを作り、評価し、Google Cloudで運用するまでを解...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/chameleon/books/google-adk-2-textbook"
+    },
+    {
+      "title_ja": "ソフトウェアエンジニアのためのPhysical AI入門 ― 技術スタックの全体像と、最初の一歩",
+      "headline": "Zenn (AI)による最新の注目発表です（注目度: ⭐⭐⭐）。",
+      "points": [
+        "技術・実践に関する重要アップデートと最新機能の公開",
+        "最近、Physical AI（フィジカルAI）という言葉を耳にする機会が増えました。自動運転、産業用ロボット、ヒューマノイドなど、AIが物理世界で働くことへの関...",
+        "今後の業務活用や関連サービスへの展開に注目が集まります"
+      ],
+      "importance": 3,
+      "tag": "技術・実践",
+      "category_desc": "エンジニア技術・実践ノウハウ",
+      "source": "Zenn (AI)",
+      "url": "https://zenn.dev/gakutofurukawa/articles/physical-ai-for-software-engineers"
     }
   ]
 }
